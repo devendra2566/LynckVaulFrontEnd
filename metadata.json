@@ -1,0 +1,5 @@
+{
+  "name": "LinkVault",
+  "description": "A secure, temporary file and text sharing platform. Upload content, set an expiry, and share via a unique, hard-to-guess link. Supports password protection and one-time views.",
+  "requestFramePermissions": []
+}
